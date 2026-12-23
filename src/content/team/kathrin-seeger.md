@@ -4,7 +4,7 @@ title: ''
 role: student
 position: MSc student
 order: 5
-photo:
+photo: ../../assets/team/kathrin-seeger.jpg
 show_photo: true
 email: ''
 orcid: ''
